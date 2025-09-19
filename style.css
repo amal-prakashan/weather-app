@@ -1,0 +1,234 @@
+*{
+  margin: 0;
+}
+body{
+  font-family: arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  margin-bottom: 50px;
+  min-height: 90dvh;
+  background-color: rgb(231, 230, 230);
+}
+#weatherForm{
+  margin-top: 50px;
+  margin-bottom: 50px;
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+}
+#userInput{
+  font-size: 1.5rem;
+  max-width: 200px;
+  padding: 10px;
+  border: 2px solid rgb(207, 207, 207);
+  border-radius: 10px;
+}
+#submitBtn{
+  font-size: 1rem;
+  border: none;
+  color: white;
+  background-color: black;
+  padding: 8px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+#submitBtn:hover{
+  background-color: rgba(0, 0, 0, 0.744);
+}
+
+.loader{
+  width: 40px;
+  height: 40px;
+  border: 4px solid #888888;
+  border-top: 4px solid #0065bd;
+  border-radius: 26px;
+  animation: spin 1s linear infinite;
+  margin: 20px auto;
+}
+@keyframes spin{
+  0% { transform: rotate(0deg);}
+  100% {transform: rotate(360deg);}
+}
+
+
+.card{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px;
+  max-width: 500px;
+}
+
+#cityName{
+  font-size: 3rem;
+  margin-bottom: 25px;
+  color: rgb(50, 50, 50);
+}
+
+.tempHumidity{
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+.tempContainer{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.25);
+  border-radius: 10px;
+  width: 100%;
+}
+#temperature{
+  font-size: 3rem;
+  white-space: nowrap;
+  color: rgb(50, 50, 50);
+  font-weight: bold;
+}
+
+.humidityContainer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 12px rgba(0,0,0,0.25);
+  padding: 20px;
+  border-radius: 10px;
+  width: 100%;
+}
+.humidityContainer h4{
+  color: rgb(80, 80, 80);
+}
+#humidity{
+  font-size: 1.6rem;
+  margin: 15px;
+  font-weight: bold;
+}
+
+.weather{
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 10px;
+}
+.weatherDesc{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 12px rgba(0,0,0,0.15);
+  padding: 20px;
+  border-radius: 10px;
+  width: 100%;
+}
+
+#weatherDescHeading{
+  white-space: nowrap;
+}
+#weatherEmoji{
+  font-size: 6rem;
+}
+
+.otherDesc{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px;
+  gap: 10px;
+  width: 100%;
+}
+.wind{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.15);
+  border-radius: 10px;
+  width: 100%;
+}
+.sunrise{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.15);
+  border-radius: 10px;
+  width: 100%;
+}
+.sunset{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.15);
+  border-radius: 10px;
+  width: 100%;
+}
+.wind h4, .sunrise h4, .sunset h4{
+  color: rgb(80, 80, 80);
+}
+
+#windSpeed, #sunriseTime, #sunsetTime{
+  font-size: 1.1rem;
+  white-space: nowrap;
+  margin: 10px;
+  font-weight: bold;
+  color: rgb(50, 50, 50);
+}
+
+#errorMsg{
+  color: tomato;
+}
+
+@media(max-width: 500px){
+  body{
+    padding: 50px 0;
+    margin-bottom: 25px;
+  }
+  #weatherForm{
+    margin: 50px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  #userInput{
+    text-align: center;
+  }
+  #submitBtn{
+    padding: 11px;
+    font-size: 1.4rem;
+  }
+  .card{
+    width: 300px;
+  }
+  #cityName{
+    font-size: 2.5rem;
+  }
+  #temperature{
+    font-size: 2.5rem;
+  }
+  .weather{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+  }
+  .tempContainer,.humidityContainer,.weatherDesc{
+    padding: 10px;
+  }
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="h1">Check the Weather</h1>
+  <form id="weatherForm">
+    <input type="text" id="userInput" placeholder="Enter City">
+    <button type="submit" id="submitBtn">Get Weather</button>
+  </form>
+  <div id="loader" class="loader" style="display: none;"></div>
+  <div class="card" style="display: none">
+    <h1 id="cityName"></h1>
+    <div class="tempHumidity">
+      <div class="tempContainer">
+        <p id="temperature"></p>
+      </div>
+      <div class="humidityContainer">
+        <h4>Humidity</h4>
+        <p id="humidity"></p>
+      </div>
+    </div>
+    <div class="weather">
+      <div class="weatherDesc">
+        <h2 id="weatherDescHeading"></h2>
+        <p id="weatherEmoji"></p>
+      </div>
+      <div class="otherDesc">
+        <div class="wind">
+          <h4>Wind</h4>
+          <p id="windSpeed"></p>
+        </div>
+        <div class="sunrise">
+          <h4>Sunrise</h4>
+          <p id="sunriseTime"></p>
+        </div>
+        <div class="sunset">
+          <h4>Sunset</h4>
+          <p id="sunsetTime"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="errorMsg">
+    <p id="errorMsg"></p>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
