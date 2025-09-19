@@ -20,8 +20,8 @@ Users can search for a city and view real-time weather details such as temperatu
 
 1. Clone the repository:
    
-   git clone https://github.com/amal-prakashan/weather-app.git
-   cd weather-app
+      git clone https://github.com/amal-prakashan/weather-app.git
+      cd weather-app
 
 ---
 
